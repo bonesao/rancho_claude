@@ -118,10 +118,33 @@ Qué cambia en la práctica:
 - **Blanca**: la fruta cae desde +10 m, así que lo práctico es **lona/sábana grande bajo la copa y sacudir las ramas bajas o esperar la caída natural**; juntar de la copa es poco realista. Ojo con la fruta que cae al pasto/suelo (contaminación, moscas): juntar seguido.
 - Como hay mucha más fruta roja/negra de lo que se pensaba, la blanca puede quedar como complemento chico o como lote aparte liviano (ver "Preguntas abiertas").
 
+## Versión simple elegida (2026-11-28)
+
+Setup real: **balde de 20 L con tapa y airlock, un sobre de levadura de 5 g, azúcar y fruta. Sin densímetro ni otros insumos.** Todo se mide por proporciones. Esta versión reemplaza al proceso largo de arriba para el primer lote.
+
+**Ancla:** el sobre de 5 g alcanza para 20–25 L, se usa entero. Techo del balde: ~15 L (dejar 25 % de aire por la espuma).
+
+**Proporciones por litro final:** ~0,5 kg de fruta, ~130–140 g de azúcar (100 g/L si la levadura es de pan, que aguanta menos alcohol), ~½ limón (probar: viva, no ácida).
+
+| Fruta | Final | Azúcar | Limones |
+|---|---|---|---|
+| 2,5 kg | 5 L (7 L = más liviano, piso razonable) | ~700 g (7 L: ~1 kg) | 1–2 |
+| 4 kg | 8 L | ~1,1 kg | 2 |
+| 5 kg | 10 L | ~1,4 kg | 2–3 |
+
+Más agua con poca fruta baja color, cuerpo y también la acidez (más riesgo de contaminación): no pasar de ~0,35 kg de fruta por litro.
+
+**Pasos:** higiene del balde, estrujar fruta, azúcar disuelta en agua tibia, agua del pozo hasta el volumen, limón, levadura rehidratada, tapa con airlock.
+1. **Días 1–5/7 en el balde con la fruta**, abriendo 2 veces por día para hundir el sombrero. Colar cuando baje la espuma y el burbujeo se calme. No pasar de 7 días con fruta adentro (moho, amargor).
+2. **Colar y pasar** a un recipiente que quede casi lleno (bidón, garrafas PET de 2 L o damajuana). Opciones de airlock para el segundo recipiente: globo con un pinchazo de alfiler, o manguera a un vaso de agua. Si solo hay balde: lavarlo y devolver el líquido (más aire, más riesgo de vinagre).
+3. **Secundaria** hasta que corte el burbujeo (semanas), reposar, embotellar el líquido claro dejando borras.
+
+**Decisión (2026-11-28):** había 2,5 kg de fruta; se decidió **congelar y sumar fruta durante ~1 semana (máx. ~2)** para llegar a ~5 kg (10 L) antes de arrancar, porque la temporada termina en diciembre y el balde a mitad de carga tiene menos aire en la primaria. Con 10 L hace falta un recipiente de ~10 L (o dos de 5 L) para la secundaria.
+
 ## Registro de lotes
 
 _(completar a medida que se haga)_
 
 | Fecha | Lote | Fruta (kg) | Densidad inicial | Notas |
 |---|---|---|---|---|
-| | | | | |
+| (pendiente, ~dic 2026) | Lote 1, versión simple | 2,5 kg congelados el 2026-11-28, objetivo ~5 kg | sin densímetro | Levadura 5 g (¿vino o pan?: definir azúcar); 10 L en balde de 20 L |

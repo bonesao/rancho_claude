@@ -112,9 +112,10 @@ A handful of steel-mesh walk-through arches (vertical trellis, priority crops: z
 
 ### Vino de mora (2026-11-07) — season is NOW
 Mulberry (black-ripening + white) in season Oct–Dec. Guide in [vino_de_mora.md](vino_de_mora.md).
-- [ ] Start harvesting every few days and freezing (negra / roja oscura / blanca in separate bags)
-- [ ] Buy minimal kit before fermenting: densímetro, metabisulfito, pectinasa, levadura, damajuana + airlock
-- [ ] Decide batch size (5 L control vs. 5 L white+black) once yield is known
+- [ ] Keep harvesting and freezing: 2.5 kg frozen as of 2026-11-28, goal ~5 kg within ~1–2 weeks (season ends in December), then start the batch
+- [x] Kit decided (2026-11-28): simple version, 20 L bucket + airlock + 5 g yeast sachet, no densímetro (see "Versión simple elegida" in the guide)
+- [ ] Sort out a ~10 L secondary container (bidón, damajuana, or 2×5 L PET) with a homemade airlock (balloon with pinhole)
+- [ ] Check whether the 5 g sachet is wine or bread yeast (sets sugar amount)
 
 ### Chicken coop — design phase (2026-09-11, updated 2026-09-29)
 Mobile tractor, 5 hens to start, ~2×4 m, eggs only. Design v0 and material
