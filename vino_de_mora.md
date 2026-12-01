@@ -141,6 +141,14 @@ Más agua con poca fruta baja color, cuerpo y también la acidez (más riesgo de
 
 **Decisión (2026-11-28):** había 2,5 kg de fruta; se decidió **congelar y sumar fruta durante ~1 semana (máx. ~2)** para llegar a ~5 kg (10 L) antes de arrancar, porque la temporada termina en diciembre y el balde a mitad de carga tiene menos aire en la primaria. Con 10 L hace falta un recipiente de ~10 L (o dos de 5 L) para la secundaria.
 
+**Sumar zarzamora (2026-12-01):** buena idea, es un corte clásico. La zarzamora aporta lo que a la mora le falta (acidez, color, aroma, algo de tanino), así que cumple el rol de la "roja oscura" de la guía larga.
+- Cosechar solo **negra y opaca** (se desprende sin tirar); la roja o brillante es muy ácida y amarga.
+- Proporción: **~1 kg de zarzamora cada 4 kg de mora** (20-25 % de la fruta, máx. ~30 %). Cuenta dentro de los ~0,5 kg de fruta por litro, no se suma aparte.
+- **Limón: probar el mosto antes de agregar.** Con zarzamora suele alcanzar con 0-1 limón (en vez de 2-3); si ya se siente viva, no sumar.
+- No triturar las semillas (duras, dan amargor): estrujar con la mano alcanza.
+- Congelar aparte, igual que la mora, y juntar con guantes (espinas) en fruta seca.
+- Madura más tarde que la mora (aprox. diciembre-enero): si no hay fruta lista todavía, la ventana de la primaria puede estirarse unos días o arrancar solo con mora y sumar la zarzamora a los 2-3 días de fermentación (congelada, estrujada).
+
 ## Registro de lotes
 
 _(completar a medida que se haga)_
