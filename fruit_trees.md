@@ -438,3 +438,13 @@ The 2026-10-08 "localized to one shoot" read no longer holds: pulgón has sprawl
 - **Do now:** pick every fruit (on the tree and fallen), seal in a clear/black bag in full sun for ~1 week or freeze, then discard. Not compost, not buried shallow. Pelón is a total loss this year.
 - **Protect next:** durazno and ciruelo are ripening soon and share the pest. Hang fruit-fly traps now (protein bait bottles, or Jackson trap with trimedlure for monitoring), pick fruit promptly at ripeness, clear drops weekly.
 - **Next season:** bag fruit (paper/nylon bags) at walnut size, covers fruit fly and grafolita without sprays. Optional organic bait spray with spinosad (e.g. Spintor cebo) on foliage patches from first color.
+
+### Pelón/durazno/ciruelo — 2027 preventive plan for fruit fly and grafolita (logged 2026-12-03)
+Sprays only reach adults (flies/moths) on the outside; larvae inside the fruit are untouchable. So timing comes from traps, not the calendar. Verify product labels and local availability before buying.
+- **Traps first (Aug-Sep 2027):** hang fruit-fly and grafolita traps before fruit set, check weekly. First catches set the start of the bait sprays.
+- **Spinosad bait (e.g. Spintor cebo):** the main organic option for fruit fly. Spot-spray coarse droplets on a few leaves per tree (not on fruit or flowers), from first fruit color or first trap catches, every 7-10 days and again after rain. Keep it off open flowers and away from bees (toxic on direct contact). Use it in the evening.
+- **Bagging at walnut size:** does most of the work, no spray needed. Sprays are the backup for fruit that can't be bagged.
+- **Grafolita:** *Bacillus thuringiensis* (Bt) timed to egg hatch after moth catches in the trap, repeated per label. Gentler on beneficial insects than spinosad.
+- **Kaolin clay (particle film):** reported to deter egg-laying on fruit. Unverified for stone fruit here and may not be sold locally. Check before counting on it.
+- **Dormant/other sprays (separate from the above):** earlier bud-swell Poligrhesa and copper at leaf fall, both already logged above. Don't spray anything during bloom.
+- **Sanitation does the rest:** clear drops weekly, destroy infested fruit in a sealed bag in the sun.

@@ -164,6 +164,7 @@ Black aphids on a tender shoot tip with curled leaves, near flower buds. Details
 - [ ] Pick ALL pelón fruit (tree + ground), seal in bag in the sun ~1 week or freeze, discard (not compost)
 - [ ] Hang fruit-fly traps THIS WEEK (durazno and ciruelo ripening next); pick ripe fruit promptly, clear drops weekly
 - [ ] Next season: bag fruit at walnut size (pelón, durazno, ciruelo); consider spinosad bait
+- [ ] Aug-Sep 2027: hang fruit-fly + grafolita traps before fruit set; plan bait sprays (spinosad, Bt) from first catches. See fruit_trees.md "2027 preventive plan"
 
 ### Ciruelo — air layer on broken branch (2026-11-17)
 Branch broke under fruit load; air-layer wrap set (bottle + soil + black nylon). Details in [fruit_trees.md](fruit_trees.md).
