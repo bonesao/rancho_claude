@@ -431,3 +431,10 @@ The 2026-10-08 "localized to one shoot" read no longer holds: pulgón has sprawl
 - **Check:** cut 2-3 affected fruits through the patch to the pit. Caterpillar/tunnel/brown frass = grafolita; shallow corky patch, clean flesh = surface cause. Also check pelón shoot tips for wilted gummy ends.
 - **Do now:** destroy affected fruit away from trees (not compost). Buy/hang grafolita pheromone trap + fruit fly trap this week (backlog since 2026-08-19).
 - **Pending:** cut-open result.
+
+## Pelón — fruit infested, likely fruit fly (2026-12-03)
+- **Observed:** nearly all pelón fruits infested. One cut open: brown rotten pulp with a small worm. Photos show small dark flies on the skin and small puncture/burrow spots on most fruit.
+- **Read:** legless small maggot + brown pulp + flies on the skin = mosca de la fruta (*Ceratitis capitata*), not grafolita (grafolita = caterpillar with a brown head, tunnel to the pit, frass). Possibly both (the Nov 19 gum could have been grafolita). Confirm by looking at the larva: legless and white = fly.
+- **Do now:** pick every fruit (on the tree and fallen), seal in a clear/black bag in full sun for ~1 week or freeze, then discard. Not compost, not buried shallow. Pelón is a total loss this year.
+- **Protect next:** durazno and ciruelo are ripening soon and share the pest. Hang fruit-fly traps now (protein bait bottles, or Jackson trap with trimedlure for monitoring), pick fruit promptly at ripeness, clear drops weekly.
+- **Next season:** bag fruit (paper/nylon bags) at walnut size, covers fruit fly and grafolita without sprays. Optional organic bait spray with spinosad (e.g. Spintor cebo) on foliage patches from first color.

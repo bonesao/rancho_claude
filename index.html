@@ -44,7 +44,7 @@
 <body>
 <main>
   <h1>🌱 Rancho Dashboard</h1>
-  <div class="sub">Loma Verde, Escobar · last updated <b>2026-11-28</b> · ticks are saved on this device only</div>
+  <div class="sub">Loma Verde, Escobar · last updated <b>2026-12-03</b> · ticks are saved on this device only</div>
 
   <section>
     <h2>This week (Nov 12–18)</h2>
@@ -57,7 +57,7 @@
       <li><label><input type="checkbox"><span>Corn + pumpkin were re-sown Nov 11: label the rows with stakes and don't weed inside them until ~15 cm. Identify corn vs sunflower in the surviving row; decide on beans for the 3-sisters</span></label></li>
       <li><label><input type="checkbox"><span>Check the big beet(s) in bolsón 1: harvest the largest before they go woody</span></label></li>
       <li><label><input type="checkbox"><span>Plant the 4th avocado (confirm status); check shade cover on the new ones before the heat</span></label></li>
-      <li><label><input type="checkbox"><span>Durazno/pelón: cut open aborted fruitlets and the pelón fruits with amber gum (larva = grafolita, rot = monilia, clean = normal); destroy affected fruit</span></label></li>
+      <li><label><input type="checkbox"><span>Pelón fruit infested (likely fruit fly): pick all fruit incl. fallen, seal in bag in the sun ~1 week, discard (not compost)</span></label></li>
     </ul>
   </section>
 
@@ -75,7 +75,7 @@
       <li><label><input type="checkbox"><span>Artichoke: ~7 more small heads on the big plant, harvest as they fill
       </span></label></li>
       <li><label><input type="checkbox"><span>Amaranth re-sow (optional)</span></label></li>
-      <li><label><input type="checkbox"><span>Buy pest traps: grafolita pheromone (durazno) + fruit-fly (durazno, membrillo)</span></label></li>
+      <li><label><input type="checkbox"><span>Hang fruit-fly traps NOW (durazno and ciruelo ripening next) + grafolita pheromone trap</span></label></li>
     </ul>
     <h3>Further out</h3>
     <ul>
@@ -132,7 +132,7 @@
   // Persist ticks per device (best effort; page works without storage).
   try {
     const boxes = document.querySelectorAll('input[type=checkbox]');
-    const key = 'rancho-ticks-2026-11-17';
+    const key = 'rancho-ticks-2026-12-03';
     const saved = JSON.parse(localStorage.getItem(key) || '[]');
     boxes.forEach((b, i) => {
       b.checked = !!saved[i];
