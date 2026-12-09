@@ -187,7 +187,7 @@ qué largos tiene la maderera (3 m vs 4 m) y adaptar.
 |------|-------|-------|
 | Terciado exterior (fenólico/marino si da el presupuesto) | 5 placas de 2,44 x 1,22: 4 de 12 mm + 1 de 18 mm | 12 mm: paredes (frente, fondo, 2 hastiales), techo a dos aguas, nidos, rampa. 18 mm: piso de la casilla (~1,8 m²; sobra buena parte). El techo también puede ir en 12 mm (el modelo usa 15 mm) |
 | Chapa para techo | 2 (una de ~2,5 m para los 2 faldones de ~1,1 x 1,2 m, más una chica o retazo) | Faldones de la casilla con alero y cobertizo del comedero (~1 x 1 m) |
-| Ruedas neumáticas ~30 cm con eje/buje | 2 | Verificar el diámetro del agujero para el perno del eje |
+| Ruedas neumáticas ~30-34 cm con cubo/rodamientos | 2 (+1 cámara de repuesto) | Qué pedir, preguntas al vendedor e instalación: sección *Ruedas: qué comprar, cómo pedirlo e instalación* |
 | Bulones M8 con tuerca y arandela, ~100–120 mm | ~12 | Brazos y riostras de la manija, y cartelas de las palancas, pasantes (no tornillos para madera) |
 | Barra de acero lisa Ø32 mm (o caño de pared gruesa) | 1 de ~2,15 m | Eje transversal bajo la casilla (gira dentro de los postes). Torsión ~30 kgf·m según cuentas a mano: confirmar el material con el herrero |
 | Planchuela de acero 40×8 mm | 2 de ~0,2 m | Bielas (manivelas) soldadas a cada punta del eje; el eje de la rueda va a 12 cm del eje |
@@ -277,6 +277,123 @@ handle bars and lift/pull as before (nothing drags on the ground).
   choice (ask the herrero); prototype one wheel assembly first; stop block and pin hole alignment on the
   real post; a platform-on-crank variant was considered and not built.
 
+## Ruedas: qué comprar, cómo pedirlo e instalación (2026-12-09)
+
+Gallinero armado (con pequeñas diferencias respecto del v6); **falta el mecanismo de ruedas**. Esta sección
+baja a tierra la parte de ruedas del diseño v5/v6 (eje acodado, ver arriba). Los números salen del modelo
+y de cuentas a mano, no de un catálogo: precios y medidas de góndola sin verificar.
+
+### Qué necesita el mecanismo de la rueda
+
+| Dato | Valor | Por qué |
+|------|-------|---------|
+| Carga estática por rueda | ~125 kgf (246 kgf entre las dos, con ~283 kg de gallinero) | Con madera mojada, saligna o la casilla ampliada sube. Contar con 300 kg totales |
+| Capacidad nominal a pedir | **≥ 150 kg por rueda, mejor 200 kg** | Margen x1,5-2 por golpes al pasar un pozo o un tronco. Si el vendedor no informa capacidad, desconfiar |
+| Diámetro | ~30-34 cm | Ver abajo: la altura del eje se define con la rueda en la mano |
+| Ancho de banda | 7-10 cm | Más ancha se hunde menos en pasto blando. Más de ~10 cm pide más luz lateral contra el marco |
+| Agujero del cubo | 16 mm (5/8") o 20 mm (3/4") | El perno-eje del diseño es Ø16; si el cubo es de 20, usar perno de 20 |
+| Largo del cubo | anotar en mm | Define el largo del eje: cubo + arandelas + tuerca + 1 cm (el modelo usa ~18 cm) |
+| Rodado | giro libre y lento (a paso de persona) | No hace falta nada de alta velocidad |
+
+### Qué comprar
+
+**Opción recomendada: rueda de carretilla reforzada, medida 3.50-8 (≈ 34 cm) o 4.00-8 (≈ 36 cm), con cámara,
+llanta de chapa y cubo con 2 rodamientos.** Es el tipo de rueda más fácil de conseguir en ferreterías, corralones
+y Mercado Libre, y repuestos (cámara, cubierta) hay en cualquier gomería. La 3.50-8 queda algo más grande que los
+30 cm del modelo: no es problema, sube la altura del eje unos 2 cm (ver instalación).
+
+Tradeoffs que conviene decidir:
+
+| Tipo | A favor | En contra |
+|------|---------|-----------|
+| **Neumática con cámara** (recomendada) | Flota mejor en suelo blando, amortigua, rueda con poco esfuerzo, repuestos fáciles | Se pincha (espinas de tala, espinillo, alambres). Se mitiga con sellador para cámaras o inflando bien |
+| **Maciza / de poliuretano / "antipinchazos"** | Cero mantenimiento, no se pincha | Más dura, rueda peor en pasto blando y barro, cubo muchas veces solo con buje, a veces más cara |
+| **Plástico/rueda chica de zorra** | Barata | No recomendada: llanta plástica que se raja con 125 kgf y carga baja |
+
+Dentro de la neumática, el cubo:
+- **Con rodamientos sellados (2RS), uno a cada lado:** mejor opción, gira libre, aguanta años. Pedir rodamientos
+  6202/6203 o equivalentes y que sean de verdad (no es raro que vengan "falsos" de buje).
+- **Con buje de bronce o plástico:** sirve para este uso (movés el gallinero cada pocos días, no es uso continuo)
+  si lo engrasás. Más barato, más mantenimiento.
+- Llanta **de chapa** (no plástico), porque lleva el peso con la manivela empujando de costado.
+
+Cantidad: **2 ruedas** (más una cámara de repuesto de la misma medida, es barata).
+
+**Complementos para el eje de rueda** (los hace o compra el herrero, ver *Viaje 2* en la lista de compras):
+- Perno/bulón **M16 (o M20 si el cubo es de 20)**, calidad 8.8, **de caña lisa larga** (la rueda gira sobre la caña
+  lisa, no sobre la rosca), largo ≈ largo del cubo + 6-7 cm. 2 unidades.
+- 2 arandelas grandes de acero (planas, para cubo) + 2 **tuercas autofrenantes** (nylock) **o** tuerca almenada con
+  pasador (chaveta), que es lo más seguro para un eje de rueda.
+- 2-4 arandelas finas más para calzar la holgura del cubo.
+- Grasa (litio o cualquiera de rodamientos) y anticorrosivo/esmalte para lo soldado.
+
+### Cómo pedirlo
+
+Texto para buscar o mandar a un vendedor (Mercado Libre, ferretería industrial, casa de repuestos para
+carretillas, o una gomería que venda ruedas):
+
+> Rueda para carretilla reforzada **3.50-8** (o 4.00-8), **con cámara**, **llanta de chapa**, cubo con **2 rodamientos**,
+> agujero de eje de **16 mm (5/8")** [o 20 mm]. Necesito **2 unidades** y que soporte **mínimo 150 kg cada una**.
+
+**Preguntas para confirmar antes de pagar** (sacar respuestas por escrito, en el chat de la publicación):
+1. Diámetro interior del cubo (mm) y largo del cubo (mm).
+2. Capacidad de carga **por rueda** (kg), no del conjunto.
+3. ¿Llanta de chapa o plástico?
+4. ¿Rodamientos o buje? ¿Vienen engrasados/sellados?
+5. Ancho de la cubierta (mm) y diámetro total inflada (cm).
+6. ¿Trae cámara? Tipo de válvula (la de auto/Schrader es la fácil de inflar).
+7. Si es de "3.50-8" o "4.00-8" real, o una chica que dice serlo (pedir foto con regla/cinta).
+
+**Cuándo ir a ver las ruedas en persona:** si podés pasar por un corralón o ferretería que las tenga, medir con
+cinta el diámetro y comprobar que el cubo gira libre y sin juego. Es la compra donde más conviene tocar antes de pagar.
+
+**Orden:** comprar las ruedas **antes** de que el herrero corte nada ni se agujeree ningún poste.
+
+### Consejos de instalación
+
+1. **Ruedas primero, agujeros después.** En el diseño, la altura del eje sobre el suelo es igual al radio de la
+   rueda (`SHAFT_Z = WHEEL_R`): estacionada, la rueda apoya justo en el suelo con el cubo a la altura del eje. Con
+   la rueda comprada inflada, medir el radio **cargada** (aprieta 1-2 cm) y usar esa altura para el agujero del eje en los dos postes.
+   Si el modelo dice 15 cm y la rueda real tiene 17, el eje sube 2 cm y listo. Mismas alturas en ambos postes
+   (medir desde el suelo con nivel o regla, no con el borde de la madera).
+2. **Alinear los dos agujeros del eje.** Es el error más común: agujeros a distinta altura o desalineados en el
+   eje y el eje roza o se traba. Lo ideal: sujetar los dos postes juntos o marcar con un hilo de tensión y usar
+   mecha larga; o taladrar el primero y pasar el eje por una guía para el segundo.
+3. **Casquillos.** Meter un caño de pared gruesa (o bronce) como casquillo en cada agujero, ligeramente más ancho
+   que el eje (juego de ~1 mm), engrasado. Es lo que evita que el eje se coma la madera con los giros. Los collares
+   con prisionero (o topes soldados) fijan el eje en sentido axial.
+4. **Soldar las bielas (manivelas) en la misma posición angular.** Con el eje apoyado plano sobre una mesa,
+   abrazar las dos planchuelas con un nivel o una escuadra para que queden paralelas y a 90° del eje. Si una biela
+   queda adelantada, una rueda baja antes que la otra y ese lado carga más peso: se tuerce el eje.
+5. **Perno-eje perpendicular a la biela.** Escuadra y punteo antes del cordón completo; el perno debe quedar
+   a 90° de la planchuela y paralelo al eje principal, o la rueda va inclinada y se come el costado.
+6. **Holgura del cubo.** Después de armar, la rueda debe girar libre con ~1-2 mm de juego axial: tuerca justa, no
+   apretada a fondo. Ahí entran las arandelas finas para calzar. Si queda dura, aflojar un poco; si baila, otra
+   arandela.
+7. **Frenar la tuerca.** Tuerca autofrenante nueva (no reutilizar) o almenada con pasador. Un eje que se afloja
+   y deja salir la rueda con el gallinero levantado es el accidente a evitar.
+8. **Luz lateral.** Con la rueda montada, comprobar a mano un giro completo, en las dos posiciones (estacionada y
+   bajada): ≥ 1,5 cm de luz contra postes, travesaños, malla y cualquier tornillo saliente. La malla debajo de la casilla es lo
+   que primero se engancha.
+9. **Probar antes de soldar del todo.** Armar un solo conjunto (eje + una biela + una rueda, ya mencionado como
+   prototipo en *Open*), punteado, y probar a mano el recorrido de la manija de 100°, el tope y el pasador. Después
+   terminar los cordones.
+10. **Primera prueba con el gallinero vacío** (sin gallinas), subir la manija con ayuda, comprobar que el eje no
+    flexa de forma visible, que no se traba el pasador y que las dos ruedas bajan a la vez. Soltar la manija
+    **siempre controlada** (el peso cae 12 cm sobre la biela si se suelta).
+11. **Presión de las cubiertas.** Dentro del máximo que figura en el costado de la cubierta. Para pasto blando
+    sirve inflar algo menos que el máximo (≈ 1,5-2 bar, 20-30 psi) y subir si hay que mover por piso duro; revisar
+    cada tanto, como cualquier rueda.
+12. **Mantenimiento.** Engrasar casquillos y cubos al principio de cada estación, revisar la tuerca de cada rueda
+    antes de la primera mudanza del año, pintar los cordones de la soldadura (anticorrosivo) porque están a la
+    intemperie y en pasto húmedo.
+
+### Preguntas abiertas que cambian lo anterior
+
+- Peso real del gallinero armado (en pino/saligna, con la casilla actual): si pasa de ~300 kg, subir a ruedas de 200+ kg cada una.
+- Medida real de las bielas y la altura del eje en los postes que ya están puestos (hacia dónde se movió algo respecto del v6).
+- Qué ya tiene hecho el herrero, si tiene algo: material del eje y casquillos aún sin confirmar.
+
 ## 3D model (Blender)
 
 - Build script: `models/chicken_coop_model_v6.py` (parametric; dimensions are variables at the top,
@@ -351,3 +468,4 @@ Worth deciding a dry/shaded dust-bath spot once the run layout is settled.
 | 2026-10-12 (v6) | Built so far: bottom/top rail frame + posts + proto house inside the perimeter (chickens arrive soon). v6 adopted: H = 1.40 (mesh 1.5), posts on the ground inside the rail L, run posts at 1.0/2.5/4.0, door to the back centred on x = 2.5 (1.26 m tall), house floor 0.40 m, real window 1.02x1.02 in the west gable, machimbre walls. v5 frozen. Hub 0.91 m, ~36 kgf east lift (hand calcs not re-derived for the lower CG). |
 | 2026-10-12 (v6 edit) | Second row of posts already set on site, so the back door now hinges on `post_back_1` (x 2.5) and spans x 2.54-3.30 instead of being centred; feed corner moved east. Edited in place (still v6). |
 | 2026-10-12 | Door parked: for the MVP (chickens arriving) the back door will be a hack: mesh stapled to a wooden post, tied in place with external wire. The real door (design above) comes after the MVP is done. |
+| 2026-12-09 | Gallinero construido (pequeñas diferencias respecto del v6). Faltan las ruedas: se agregó la sección *Ruedas: qué comprar, cómo pedirlo e instalación* (especificación, preguntas al vendedor, consejos de instalación). |

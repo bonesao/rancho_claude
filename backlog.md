@@ -117,7 +117,15 @@ Mulberry (black-ripening + white) in season Oct–Dec. Guide in [vino_de_mora.md
 - [ ] Sort out a ~10 L secondary container (bidón, damajuana, or 2×5 L PET) with a homemade airlock (balloon with pinhole)
 - [ ] Check whether the 5 g sachet is wine or bread yeast (sets sugar amount)
 
-### Chicken coop — design phase (2026-09-11, updated 2026-09-29)
+### Chicken coop: built, wheels pending (updated 2026-12-09)
+Structure is built (small deviations from v6). Remaining: the wheel mechanism.
+- [ ] Buy 2 pneumatic wheels (3.50-8, rated >= 150 kg each, 16 mm hub) before the herrero or any post drilling; spec, vendor questions and install tips in the *Ruedas* section of [chicken_coop.md](chicken_coop/chicken_coop.md)
+- [ ] Measure the loaded wheel radius, set the shaft height from it, drill and sleeve the shaft holes
+- [ ] Herrero: shaft, cranks (same angle), stub axles; prototype one wheel first
+- [ ] First lift test with the coop empty
+
+(older design-phase notes below are historical)
+### Chicken coop, design phase (2026-09-11, updated 2026-09-29)
 Mobile tractor, 5 hens to start, ~2×4 m, eggs only. Design v0 and material
 list in [chicken_coop.md](chicken_coop/chicken_coop.md). Predator pressure is low but not
 zero: moderate spec (welded mesh, nightly pop-hole lockup, small skirt).
