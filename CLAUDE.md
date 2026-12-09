@@ -18,7 +18,7 @@ Latitude: -34.346692535527566
 Longitude: -58.83940896971598
 Power is on-grid, although in the future some solar panels may be installed
 Water comes from a well inside the property, there is no real concern of scarcity in that regard.
-Projects with a 3D model keep it in a `models/` folder inside the project folder (Blender, built from parametric scripts); before discussing such a project (e.g. the chicken coop), look at its latest renders and keep them current when the design changes (see the project file for the list; the chicken coop lives in `chicken_coop/` and is at v6 → `chicken_coop/models/renders_v6/`, older versions stay frozen in `chicken_coop/models/renders/`, `renders_v2/` … `renders_v5/` for history).
+Projects with a 3D model keep it in a `models/` folder inside the project folder (Blender, built from parametric scripts); before discussing such a project (e.g. the chicken coop), look at its latest renders and keep them current when the design changes (see the project file for the list; the chicken coop lives in `chicken_coop/` and is at v7 (as-built, first pass from one photo) → `chicken_coop/models/renders_v7/`, older versions stay frozen in `chicken_coop/models/renders/`, `renders_v2/` … `renders_v6/` for history).
 There is a separate "fruit_trees.md" file with more information on the current layout and rooster of trees that are being cared for.
 There will be other separate files such as "vegetable_patches.md", "chicken_coop/chicken_coop.md", etc... where the current status will be reflected (what was planted, when) plus other historical references for those projects
 

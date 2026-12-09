@@ -119,7 +119,9 @@ Mulberry (black-ripening + white) in season Oct–Dec. Guide in [vino_de_mora.md
 
 ### Chicken coop: built, wheels pending (updated 2026-12-09)
 Structure is built (small deviations from v6). Remaining: the wheel mechanism.
-- [ ] Buy 2 pneumatic wheels (3.50-8, rated >= 150 kg each, 16 mm hub) before the herrero or any post drilling; spec, vendor questions and install tips in the *Ruedas* section of [chicken_coop.md](chicken_coop/chicken_coop.md)
+- [ ] Send more photos of the built coop (other angles) to correct model v7
+- [ ] Decide wheel position: inside the frame (back window blocks outside wheels); then buy wheels (check under-floor clearance, ~26 cm wheels)
+- [ ] (old, pending that decision) Buy 2 pneumatic wheels (3.50-8, rated >= 150 kg each, 16 mm hub) before the herrero or any post drilling; spec, vendor questions and install tips in the *Ruedas* section of [chicken_coop.md](chicken_coop/chicken_coop.md)
 - [ ] Measure the loaded wheel radius, set the shaft height from it, drill and sleeve the shaft holes
 - [ ] Herrero: shaft, cranks (same angle), stub axles; prototype one wheel first
 - [ ] First lift test with the coop empty

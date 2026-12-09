@@ -2,7 +2,7 @@
 
 Small hobby flock project (not a production operation): **5 laying hens** to start (eggs only,
 no meat plan) in a **mobile tractor, 2.0 × 4.0 m**, wood frame + galvanized hexagonal mesh, raised
-house at one end. Location: Loma Verde, Escobar. Current design: **v6** (below; = v5 adapted to what was found while building). Earlier
+house at one end. Location: Loma Verde, Escobar. Current design: **v7** (as-built, first pass from one photo, 2026-12-09; v6 below is the previous one). Earlier
 versions (v0-v4 wheels) are in `chicken_coop_archive.md` (outdated, not a source of truth).
 
 ## General recommendations
@@ -34,7 +34,29 @@ that hold for any version:
 - Any opening a paw or head can reach through (louvers, nest-box lids) needs mesh or a latch.
 - Cover the run overhead (mesh) against birds of prey and cats.
 
-## Design v6 (current; last updated 2026-10-12)
+## Design v7 (as-built, first pass; 2026-12-09)
+
+**Source:** one photo of the finished coop (back-west view, 2026-12-09); more angles to come to correct this
+model. Files: `models/chicken_coop_model_v7.py` → `models/chicken_coop_v7.blend`; renders in `models/renders_v7/`
+(`render_views_v7.py`, run headless: `blender -b -P render_views_v7.py`). v6 files are frozen. Everything not
+mentioned here is as in v6 below.
+
+**What changed from v6 (built):**
+- **The house is split in two rooms connected inside:** a **sleeping room** (front, floor 0.40 m: roosts, pop-hole +
+  ramp on the east wall, the reused louvered window on the west wall) and an **egg room** (back, with the nest boxes
+  inside). Each room has its own window for easy access. The old outside nest boxes are gone.
+- **Second louvered window on the BACK long side**, low (sill near the ground, ~1.0 m tall, as wide as the house),
+  hinged on the west edge and opening outward, with a mesh strip above it under the eave.
+- **Wheels not built and not drawn** (`SHOW_WHEELS = False`): a wheel outside the frame would block the low back
+  window. The next step is the inside-the-frame wheel option (see the *Ruedas* section: under-floor clearance and
+  26 cm wheels).
+
+**ASSUMED in the model (verify with the next photos; each is a parameter at the top of the script):**
+`PART_Y = 1.25` (partition position), `EGG_Z = 0.12` (egg room floor lower than the sleeping floor, inferred from
+the low window sill), inner ramp between the rooms, 3 nest boxes along the back wall, partition opening size, roof
+shape (kept gable), window sizes, back wall solid parts, anything under the floor.
+
+## Design v6 (previous; last updated 2026-10-12)
 
 **What changed from v5 (found while building; photo of the frame on site 2026-10-12):**
 - **Frame height H = 1.40 m** (mesh is 1.5 m, not 1.6). Posts are exactly 1.40 m and stand on the
@@ -469,3 +491,4 @@ Worth deciding a dry/shaded dust-bath spot once the run layout is settled.
 | 2026-10-12 (v6 edit) | Second row of posts already set on site, so the back door now hinges on `post_back_1` (x 2.5) and spans x 2.54-3.30 instead of being centred; feed corner moved east. Edited in place (still v6). |
 | 2026-10-12 | Door parked: for the MVP (chickens arriving) the back door will be a hack: mesh stapled to a wooden post, tied in place with external wire. The real door (design above) comes after the MVP is done. |
 | 2026-12-09 | Gallinero construido (pequeñas diferencias respecto del v6). Faltan las ruedas: se agregó la sección *Ruedas: qué comprar, cómo pedirlo e instalación* (especificación, preguntas al vendedor, consejos de instalación). |
+| 2026-12-09 (v7) | Built coop confirmed; house split into sleeping room + egg room (connected inside), each with its own window; low back window blocks outside wheels. v7 modeled from one photo (assumptions listed in *Design v7*), wheels hidden. v6 frozen. |
