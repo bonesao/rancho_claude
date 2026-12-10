@@ -285,6 +285,11 @@ mandatory.
 
 # Activity log
 
+- **2026-12-10** — Pea seed harvest: pulled the remaining arveja plants
+  that had been left to dry fully for seed (pea line + the few in the old
+  bed). Done now because some pods had started to split open on their own
+  (shattering), so waiting longer would have lost seed. Storage plan in
+  "Notes / lessons" below (Seed saving: peas).
 - **2026-11-11 (video tour)** — big re-sowing day + status walk:
   - New 2×2 m bed: broadcast beets, beans, peppers, broccoli.
   - Old raised bed: lots more eggplant + peppers.
@@ -391,7 +396,28 @@ mandatory.
 - **Beet harvest**: unsure of timing — ask next session (typical 55–70
   days from sowing; big tubers can go woody, so check the largest one
   soon).
-- **Seed saving (peas)**: leave pods until fully dry and rattling; store
-  dry and labelled. Note the variety if known.
+- **Seed saving (peas)**: harvested 2026-12-10 (pods were starting to
+  split; next year pull the plants a few days earlier, when pods are
+  papery-yellow and just rattling, and finish drying indoors).
+  Storage for next season:
+  - **Finish drying first**: spread the pods/plants in a single layer
+    indoors, airy and shaded, 1-2 more weeks, then shell. Seeds should be
+    hard enough that a fingernail can't dent them. Storing them
+    still-damp is what makes them mold.
+  - **Freeze for 48-72 h before storing** (or ~1 week): kills pea weevil
+    (*Bruchus pisorum*) eggs/larvae that may be inside seeds, which hatch
+    in storage and hollow them out. Look for tiny round exit holes and
+    discard those seeds.
+  - **Airtight glass jar**, filled almost full (less air), with a dry
+    desiccant: a sachet of rice or powdered milk in a paper wrapper, or
+    silica gel. Keep it cool and stable (a drawer, not a hot shed:
+    Escobar summers cook outbuildings). Fridge works too if the jar is
+    sealed (let it warm up before opening to avoid condensation).
+  - **Label**: species, variety (if known), date harvested, location
+    (pea line vs old bed). Keep the pea line and old bed seed separate,
+    in case one performs better.
+  - Peas keep 2-3 years well stored, so this batch has slack. Sow a
+    germination test (10 seeds on damp paper towel) in ~April 2027 before
+    sowing season (May), so you know the rate before committing the line.
 - **Kale (high raised bed)**: sown at an unlogged date, not seen growing.
   Check in person whether it's dead or just slow before writing it off.
