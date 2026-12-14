@@ -113,8 +113,9 @@ A handful of steel-mesh walk-through arches (vertical trellis, priority crops: z
 
 ### Vino de mora (2026-11-07) — season is NOW
 Mulberry (black-ripening + white) in season Oct–Dec. Guide in [vino_de_mora.md](vino_de_mora.md).
-- [ ] Start batch 1 now: plan changed 2026-12-14 to a **5 L batch** (found a 5 L damajuana that fits the airlock plug). The 2.5 kg already frozen is enough; the guide now treats 5 L as the single source of truth (other sizes listed briefly at the end). Extra fruit goes to a possible batch 2
+- [x] Batch 1 started 2026-12-14: 2.3 kg mora, 800 g sugar, 1 lemon, 5 g wine yeast, primary in wide container covered with cloth
 - [x] Kit decided: simple version, 5 L damajuana with airlock plug + 5 g wine yeast sachet (confirmed wine yeast, 2026-12-14), no densímetro
+- [ ] ~2026-12-19 to 12-21: strain (squeeze pulp), fill the 5 L damajuana to the neck with airlock; top up with boiled-cooled water if short. Stir/push down the cap twice a day until then
 - [x] Primary container: user has a larger wide-mouth container, covered with cloth, no airlock needed (2026-12-14)
 
 ### Chicken coop: built, wheels pending (updated 2026-12-09)

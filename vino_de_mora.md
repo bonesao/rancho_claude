@@ -64,7 +64,7 @@ Referencias: ~0,5 kg de fruta por litro final; no bajar de ~0,35 kg/L (menos fru
 
 | Cuándo | Qué |
 |---|---|
-| Dic 2026 | Armar el mosto, primaria 5-7 días, pasar a la damajuana |
+| Dic 2026 | Mosto armado 2026-12-14, primaria 5-7 días, pasar a la damajuana ~12-19 a 12-21 |
 | Ene-Feb 2027 | Secundaria, primer trasiego |
 | Abr-Jun 2027 | Segundo trasiego, reposo |
 | Jul-Ago 2027 | Frío de invierno, clarificar, embotellar |
@@ -89,4 +89,4 @@ Referencias: ~0,5 kg de fruta por litro final; no bajar de ~0,35 kg/L (menos fru
 
 | Fecha | Lote | Fruta | Notas |
 |---|---|---|---|
-| (pendiente, ~dic 2026) | Lote 1, 5 L | 2,5 kg congelados el 2026-11-28 | Levadura de vino 5 g; sin densímetro; secundaria en damajuana de 5 L con airlock |
+| 2026-12-14 | Lote 1, 5 L | 2,3 kg de mora (congelada) | 800 g de azúcar, 1 limón, levadura de vino 5 g; sin densímetro; primaria en recipiente ancho cubierto con tela. Pendiente: colar a los 5-7 días (~2026-12-19 a 12-21) y pasar a damajuana de 5 L con airlock |
