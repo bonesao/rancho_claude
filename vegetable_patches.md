@@ -244,6 +244,15 @@ old raised bed from 2026-09-11) — useful comparison point.
 - **2026-11-11 (video)**: layout confirmed tomato | luffa | pumpkin;
   tomatoes are transplants, pumpkin section re-sown again today.
 
+**Luffa germination (2026-12-14)**: pre-germinating in a sealed ziploc bag with
+moist paper worked: 2 seeds had 3 cm roots after a few days and were planted
+that day in the luffa section. An older batch on an open dish with paper towel
+got no progress in 2 weeks (paper dried out, not re-wetted); after discarding
+a few slightly moldy seeds it was moved into a ziploc too. Lesson: the sealed
+bag keeps moisture without daily rewetting. Check the bag every 2-3 days and
+plant seeds as soon as the root is 1-2 cm. Mid-December is late for luffa
+(needs ~4-5 months of heat), so plant new roots promptly.
+
 ## Ground-level sunchoke plot (neighbor's abandoned lot)
 ~3×9 m rectangle beyond the property line, planted 2026-08-11.
 Deliberately uncontained ("guerrilla" planting) — spread there is welcome,

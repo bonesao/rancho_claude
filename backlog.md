@@ -9,7 +9,7 @@ Pull from this on any conversation; add to it as things come up.
 
 ## Garden to-dos (added 2026-11-11, see [vegetable_patches.md](vegetable_patches.md))
 
-- [ ] Re-seed luffa in the tunnel's luffa section (planned "in the next days")
+- [ ] Luffa: 2 pre-germinated seeds planted in the tunnel 2026-12-14; 2nd batch (older seeds) now germinating in a ziploc, check every 2-3 days and plant as roots reach 1-2 cm
 - [ ] Check the big beet(s) — decide harvest before they go woody
 - [ ] Corn + pumpkin re-sown 2026-11-11 in the empty row: label rows, don't weed inside until ~15 cm. Identify corn vs sunflower in the surviving row (~8 plants, 40 cm) and decide on beans for the three-sisters guild
 - [x] Peas: seed plants harvested 2026-12-10 (pods were starting to split). Remaining: finish drying indoors 1-2 weeks, shell, freeze 48-72 h (weevil), store in sealed jar with desiccant, labelled (details in [vegetable_patches.md](vegetable_patches.md) notes)
