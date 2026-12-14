@@ -149,10 +149,20 @@ Más agua con poca fruta baja color, cuerpo y también la acidez (más riesgo de
 - Congelar aparte, igual que la mora, y juntar con guantes (espinas) en fruta seca.
 - Madura más tarde que la mora (aprox. diciembre-enero): si no hay fruta lista todavía, la ventana de la primaria puede estirarse unos días o arrancar solo con mora y sumar la zarzamora a los 2-3 días de fermentación (congelada, estrujada).
 
+## Cambio de plan: primer lote de 5 L (2026-12-14)
+
+Apareció una **damajuana de 5 L que encaja justo con el tapón airlock**, así que el primer lote pasa de 10 L a **5 L**. Reemplaza la decisión del 2026-11-28 de juntar hasta ~5 kg.
+
+- **Fruta: los 2,5 kg ya congelados alcanzan** (0,5 kg/L). Se puede arrancar ya, sin esperar más cosecha. Zarzamora opcional (~0,5 kg dentro de los 2,5 kg, ver sección anterior).
+- **Receta (ver tabla de la versión simple):** final 5 L, ~700 g de azúcar, 1-2 limones (probar antes), levadura de 5 g entera (sobra para 5 L, no importa).
+- **Primaria en el balde de 20 L** con la fruta, 5-7 días, hundiendo el sombrero 2 veces por día. No fermentar con la fruta directo en la damajuana: la espuma y el sombrero la desbordan y no se puede revolver.
+- **Secundaria en la damajuana de 5 L con airlock:** colar y llenar casi hasta el cuello. Si falta líquido, completar con agua hervida y enfriada o con un poco de vino aparte, no dejar cámara de aire grande.
+- La fruta que siga madurando (zarzamora, mora) se puede congelar para un **lote 2** o para un lote con blanca + negra (comparación de la guía).
+
 ## Registro de lotes
 
 _(completar a medida que se haga)_
 
 | Fecha | Lote | Fruta (kg) | Densidad inicial | Notas |
 |---|---|---|---|---|
-| (pendiente, ~dic 2026) | Lote 1, versión simple | 2,5 kg congelados el 2026-11-28, objetivo ~5 kg | sin densímetro | Levadura 5 g (¿vino o pan?: definir azúcar); 10 L en balde de 20 L |
+| (pendiente, ~dic 2026) | Lote 1, versión simple, **5 L** | 2,5 kg congelados el 2026-11-28 (alcanzan) | sin densímetro | Levadura 5 g (¿vino o pan?: definir azúcar); primaria en balde de 20 L, secundaria en damajuana de 5 L con airlock |
