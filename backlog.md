@@ -115,7 +115,7 @@ A handful of steel-mesh walk-through arches (vertical trellis, priority crops: z
 Mulberry (black-ripening + white) in season Oct–Dec. Guide in [vino_de_mora.md](vino_de_mora.md).
 - [ ] Start batch 1 now: plan changed 2026-12-14 to a **5 L batch** (found a 5 L damajuana that fits the airlock plug). The 2.5 kg already frozen is enough; the guide now treats 5 L as the single source of truth (other sizes listed briefly at the end). Extra fruit goes to a possible batch 2
 - [x] Kit decided: simple version, 5 L damajuana with airlock plug + 5 g wine yeast sachet (confirmed wine yeast, 2026-12-14), no densímetro
-- [ ] Decide the primary-fermentation container (wide mouth, ~8–10 L, or start in the damajuana with ~3 L of must and top up after straining); see "Primaria" in the guide
+- [x] Primary container: user has a larger wide-mouth container, covered with cloth, no airlock needed (2026-12-14)
 
 ### Chicken coop: built, wheels pending (updated 2026-12-09)
 Structure is built (small deviations from v6). Remaining: the wheel mechanism.

@@ -9,7 +9,7 @@ Proyecto iniciado 2026-11-07. **Source of truth: lote 1 de 5 L**, fermentado en 
 - **Damajuana de 5 L** con tapón airlock (encaja justo).
 - **Levadura de vino**, sobre de 5 g (alcanza para 20-25 L, se usa entero; sobra, no importa).
 - Azúcar, limones, agua del pozo (sin cloro). **Sin densímetro** ni otros insumos: todo se mide por proporciones.
-- Recipiente para la primaria con la fruta: ver "Primaria" más abajo (punto a confirmar).
+- **Recipiente de boca ancha** más grande para la primaria con la fruta, cubierto con tela (sin tapón).
 
 ## Frutas del terreno
 
@@ -49,7 +49,7 @@ Referencias: ~0,5 kg de fruta por litro final; no bajar de ~0,35 kg/L (menos fru
 7. **Trasiego** a un recipiente limpio, dejando las borras, ~3-4 semanas después de terminar, y de nuevo a los 2-3 meses. Una pizca de metabisulfito en cada uno si hay.
 8. **Clarificar** (el frío de julio ayuda) y **embotellar** el líquido claro y estable, sin burbujas por varias semanas.
 
-**Primaria (a confirmar):** 2,5 kg de fruta más el líquido no entran con aire suficiente en la damajuana de 5 L (la espuma y el sombrero la desbordan y no se puede revolver). Hace falta un recipiente de boca ancha de ~8-10 L para los primeros días (el balde con tapa que ya tenés sirve usado como recipiente chico, no hace falta llenarlo ni pasar a 20 L de vino). Alternativa sin recipiente extra: arrancar en la damajuana con solo ~3 L de mosto y los 2,5 kg de fruta, y completar a 5 L después de colar.
+**Primaria:** en un recipiente de boca ancha más grande que la damajuana (que ya tenés), llenado a no más de ~2/3. **No lleva tapón ni airlock**: se cubre con una tela limpia sujeta con elástico (o la tapa apoyada suelta), para que salga el CO₂ y no entren moscas. Solo la secundaria en la damajuana lleva airlock. La damajuana sola no sirve para la primaria: la espuma y el sombrero la desbordan y no se puede revolver.
 
 **Dulce o seco:** la mora suele gustar mejor semi-dulce. Opciones: dejarlo seco, o estabilizar (sorbato + metabisulfito) y endulzar antes de embotellar. Endulzar sin estabilizar en botella da refermentación y tapones que vuelan.
 
