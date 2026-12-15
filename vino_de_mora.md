@@ -43,7 +43,7 @@ Referencias: ~0,5 kg de fruta por litro final; no bajar de ~0,35 kg/L (menos fru
 1. **Higiene** de todo lo que toque el mosto (agua caliente y, si hay, solución de metabisulfito).
 2. **Estrujar** la fruta con la mano (no triturar semillas de zarzamora, dan amargor).
 3. **Azúcar** disuelta en agua tibia, agua del pozo hasta el volumen, limón, levadura rehidratada.
-4. **Primaria con la fruta, 5-7 días**, en lugar fresco y sin sol (18-24 °C). Dos veces por día, abrir y hundir el sombrero con mano o cuchara limpia. No pasar de 7 días con fruta adentro (moho, amargor).
+4. **Primaria con la fruta, 5-7 días**, en lugar fresco y sin sol (18-24 °C). Dos veces por día, abrir y hundir el sombrero con mano o cuchara limpia (que la fruta vuelva a flotar enseguida es normal: el CO₂ la levanta; lo que importa es mojarla, revolviendo bien todo el balde, sin miedo al aire en la primaria). No pasar de 7 días con fruta adentro (moho, amargor).
 5. **Colar** cuando baje la espuma y el burbujeo se calme, y pasar a la **damajuana de 5 L llenándola casi hasta el cuello**, con airlock. Si falta líquido, completar con agua hervida y enfriada.
 6. **Secundaria** hasta que corte el burbujeo (semanas, puede tardar 3-6).
 7. **Trasiego** a un recipiente limpio, dejando las borras, ~3-4 semanas después de terminar, y de nuevo a los 2-3 meses. Una pizca de metabisulfito en cada uno si hay.
