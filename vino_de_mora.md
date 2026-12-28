@@ -53,6 +53,8 @@ Referencias: ~0,5 kg de fruta por litro final; no bajar de ~0,35 kg/L (menos fru
 
 **Dulce o seco:** la mora suele gustar mejor semi-dulce. Opciones: dejarlo seco, o estabilizar (sorbato + metabisulfito) y endulzar antes de embotellar. Endulzar sin estabilizar en botella da refermentación y tapones que vuelan.
 
+**Con burbujas (opcional, al embotellar):** ~6 g de azúcar por litro (una cucharadita al ras, 4-5 g, por botella de 750 ml; una cucharada es demasiado). Solo con vino seco, sin burbujeo hace semanas y sin sorbato, en botellas de espumante o cerveza gruesa (las de vino común **pueden explotar**). Embotellar una en PET como testigo: cuando se pone dura, pasar todas a un lugar fresco. Guardar en cajón tapado, abrir frías y lejos de la cara. Probar primero con 2-3 botellas.
+
 ## Qué hay que saber de esta fruta
 
 1. **Poca acidez** (sobre todo la blanca): el ajuste que más importa. Agregar poco, probar y repetir.
