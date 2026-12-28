@@ -68,7 +68,7 @@
       <li><label><input type="checkbox"><span><span class="tag soon">~Nov 26</span>No-till potato mulch: check for shoots, top up hay</span></label></li>
       <li><label><input type="checkbox"><span><span class="tag soon">~2 weeks</span>Identify Turkish beans' habit (bush vs trellis); if trellis, move to mesh tunnel</span></label></li>
       <li><label><input type="checkbox"><span><span class="tag soon">next visit</span>Berry fence: count surviving raspberry transplants, clear wild zarzamora around them</span></label></li>
-      <li><label><input type="checkbox"><span><span class="tag soon">Now</span>Vino de mora: strain into the 5 L damajuana, fill to the neck, fit airlock</span></label></li>
+      <li><label><input type="checkbox"><span><span class="tag soon">Now</span>Vino de mora: check the airlock has water, keep the jug cool and out of the sun</span></label></li>
       <li><label><input type="checkbox"><span><span class="tag soon">Dec–Jan</span>Orange trees: 2nd foliar chelated micronutrient round (fruit sizing, sweetness)</span></label></li>
       <li><label><input type="checkbox"><span>Peas (harvested Dec 10): finish drying indoors 1-2 wks, shell, freeze 48-72 h (weevil), sealed jar + desiccant, label</span></label></li>
       <li><label><input type="checkbox"><span>Chard (bolsón 2): let stalks dry, collect and label seed</span></label></li>
@@ -107,7 +107,7 @@
       <li class="note"><b>Mesh tunnels:</b> mesh sheet size and arch shape pending.</li>
       <li class="note"><b>Irrigation control:</b> tap type, zone and power/WiFi at the spot pending.</li>
       <li class="note"><b>LoRa sensors</b> (frost alarm, well monitor): waiting on baseline answers.</li>
-      <li class="note"><b>Vino de mora:</b> batch 1 checked 12/27 (no mold, no vinegar). Strain now, then leave under airlock somewhere cool.</li>
+      <li class="note"><b>Vino de mora:</b> batch 1 strained 12/27, under airlock. First racking ~late Jan / Feb, after bubbling stops.</li>
     </ul>
   </section>
 
@@ -132,7 +132,7 @@
   // Persist ticks per device (best effort; page works without storage).
   try {
     const boxes = document.querySelectorAll('input[type=checkbox]');
-    const key = 'rancho-ticks-2026-12-27';
+    const key = 'rancho-ticks-2026-12-27b';
     const saved = JSON.parse(localStorage.getItem(key) || '[]');
     boxes.forEach((b, i) => {
       b.checked = !!saved[i];

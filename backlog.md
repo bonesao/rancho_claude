@@ -115,7 +115,8 @@ A handful of steel-mesh walk-through arches (vertical trellis, priority crops: z
 Mulberry (black-ripening + white) in season Oct–Dec. Guide in [vino_de_mora.md](vino_de_mora.md).
 - [x] Batch 1 started 2026-12-14: 2.3 kg mora, 800 g sugar, 1 lemon, 5 g wine yeast, primary in wide container covered with cloth
 - [x] Kit decided: simple version, 5 L damajuana with airlock plug + 5 g wine yeast sachet (confirmed wine yeast, 2026-12-14), no densímetro
-- [ ] **Overdue, do now** (checked 12/27: no mold, no off smell, no vinegar taste): strain without squeezing hard, fill the 5 L damajuana to the neck with airlock; top up with boiled-cooled water if short
+- [x] 12/27: strained into the 5 L jug with airlock (day 13 with fruit; no mold, no vinegar)
+- [ ] Check airlock water now and then; first racking ~3-4 weeks after bubbling stops (~late Jan / Feb 2027)
 - [x] Primary container: user has a larger wide-mouth container, covered with cloth, no airlock needed (2026-12-14)
 
 ### Chicken coop: built, wheels pending (updated 2026-12-09)
