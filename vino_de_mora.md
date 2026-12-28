@@ -89,4 +89,4 @@ Referencias: ~0,5 kg de fruta por litro final; no bajar de ~0,35 kg/L (menos fru
 
 | Fecha | Lote | Fruta | Notas |
 |---|---|---|---|
-| 2026-12-14 | Lote 1, 5 L | 2,3 kg de mora (congelada) | 800 g de azúcar, 1 limón, levadura de vino 5 g; sin densímetro; primaria en recipiente ancho cubierto con tela. Pendiente: colar a los 5-7 días (~2026-12-19 a 12-21) y pasar a damajuana de 5 L con airlock |
+| 2026-12-14 | Lote 1, 5 L | 2,3 kg de mora (congelada) | 800 g de azúcar, 1 limón, levadura de vino 5 g; sin densímetro; primaria en recipiente ancho cubierto con tela. El 12-27 (día 13 con fruta): sin moho ni olor feo, sabor algo fuerte y ácido, sin vinagre. Se sigue: colar y pasar a damajuana de 5 L con airlock (confirmar cuando esté hecho) |
